@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TP4</string>
+    <string name="title_part1_list">Partie I : Liste des Villes Tunisiennes (ListView)</string>
+    <string name="title_part1_grid">Partie I : Grille des Villes Tunisiennes (GridView)</string>
+    <string name="title_part2_spinners">Partie II : Spinners Continents &amp; Pays</string>
+    <string name="selected_city_fmt">Ville sélectionnée : %s</string>
+    <string name="selected_city_none">Ville sélectionnée : aucune</string>
+    <string name="select_continent">Sélectionnez un continent :</string>
+    <string name="select_country">Sélectionnez un pays :</string>
+    <string name="selection_fmt">Continent %1$s; Pays %2$s</string>
+    <string name="selection_default">Continent : - ; Pays : -</string>
+    <string name="btn_wiki">Voir sur Wikipédia</string>
+    <string name="nav_listview">ListView</string>
+    <string name="nav_gridview">GridView</string>
+    <string name="nav_spinners">Spinners</string>
+</resources>
